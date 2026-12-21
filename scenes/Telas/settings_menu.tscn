@@ -80,6 +80,7 @@ anchors_preset = 0
 [node name="Node2D" type="Node2D" parent="Control3/controlMoldura" unique_id=184948835]
 
 [node name="TextureRect2" type="TextureRect" parent="Control3/controlMoldura/Node2D" unique_id=34426356]
+visible = false
 offset_left = -30.0
 offset_top = -22.0
 offset_right = 80.0

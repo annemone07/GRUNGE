@@ -1,11 +1,11 @@
 [gd_scene format=3 uid="uid://bgtg7utray2f0"]
 
-[ext_resource type="Script" uid="uid://bu7sycb2nolmg" path="res://scripts/victory_screen.gd" id="1_8bv7q"]
-[ext_resource type="Script" uid="uid://b8fmxhhm746jw" path="res://scripts/controleBtFimMapa.gd" id="2_r37ee"]
-[ext_resource type="Texture2D" uid="uid://cv8dr73m7sgs1" path="res://assets/ui/mouse.png" id="3_lw7hn"]
+[ext_resource type="Script" uid="uid://bu7sycb2nolmg" path="res://scripts/victory_screen.gd" id="1_et3wc"]
+[ext_resource type="Script" uid="uid://b8fmxhhm746jw" path="res://scripts/controleBtFimMapa.gd" id="2_8e5h2"]
+[ext_resource type="Texture2D" uid="uid://cv8dr73m7sgs1" path="res://assets/ui/mouse.png" id="3_47lf1"]
 
 [node name="VictoryScreen" type="Node2D" unique_id=765099952]
-script = ExtResource("1_8bv7q")
+script = ExtResource("1_et3wc")
 
 [node name="Control" type="Control" parent="." unique_id=1798403481]
 layout_mode = 3
@@ -81,7 +81,7 @@ text = "porcentagem"
 anchors_preset = 0
 offset_right = 40.0
 offset_bottom = 40.0
-script = ExtResource("2_r37ee")
+script = ExtResource("2_8e5h2")
 
 [node name="RestartButton" type="Button" parent="Control/Control" unique_id=678909230]
 layout_mode = 0
@@ -109,12 +109,13 @@ offset_bottom = 357.0
 [node name="Node2D" type="Node2D" parent="Control/Control/controlMoldura" unique_id=433938076]
 
 [node name="TextureRect2" type="TextureRect" parent="Control/Control/controlMoldura/Node2D" unique_id=26783889]
+visible = false
 offset_left = -30.0
 offset_top = -22.0
 offset_right = 80.0
 offset_bottom = 88.0
 mouse_filter = 2
-texture = ExtResource("3_lw7hn")
+texture = ExtResource("3_47lf1")
 expand_mode = 1
 metadata/_edit_use_anchors_ = true
 
