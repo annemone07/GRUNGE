@@ -4,6 +4,7 @@
 [ext_resource type="Texture2D" uid="uid://dwl1y6upqomeb" path="res://assets/backgrounds/Menu_02.jpeg" id="2_4jc26"]
 [ext_resource type="Texture2D" uid="uid://cv8dr73m7sgs1" path="res://assets/ui/mouse.png" id="3_jdnmh"]
 [ext_resource type="AudioStream" uid="uid://dojlcn640cgt6" path="res://assets/soundtrack/props/Switch.wav" id="4_0bbhc"]
+[ext_resource type="FontFile" uid="uid://xi7ojbs5i05b" path="res://assets/fonts/KiwiSoda.ttf" id="5_57phj"]
 
 [node name="Gamemode" type="Node2D" unique_id=361609405]
 
@@ -60,5 +61,15 @@ expand_mode = 1
 [node name="Transition" type="AudioStreamPlayer2D" parent="Control" unique_id=2034896290]
 stream = ExtResource("4_0bbhc")
 
+[node name="Button" type="Button" parent="." unique_id=1722957626]
+offset_left = 51.0
+offset_top = 688.0
+offset_right = 139.0
+offset_bottom = 728.0
+theme_override_fonts/font = ExtResource("5_57phj")
+theme_override_font_sizes/font_size = 32
+text = "Voltar"
+
 [connection signal="pressed" from="Control/VBoxContainer/solo" to="Control" method="_on_solo_pressed"]
 [connection signal="pressed" from="Control/VBoxContainer/multiplayer" to="Control" method="_on_multiplayer_pressed"]
+[connection signal="pressed" from="Button" to="Control" method="_on_button_pressed"]

@@ -3,6 +3,7 @@
 [ext_resource type="Script" uid="uid://djwujccds5qx8" path="res://scripts/settings.gd" id="1_5p8wc"]
 [ext_resource type="Script" uid="uid://b3lge1mps5g2q" path="res://scripts/controlSettings.gd" id="2_r6d6q"]
 [ext_resource type="Texture2D" uid="uid://cv8dr73m7sgs1" path="res://assets/ui/mouse.png" id="3_6wm04"]
+[ext_resource type="FontFile" uid="uid://xi7ojbs5i05b" path="res://assets/fonts/KiwiSoda.ttf" id="4_h1cik"]
 [ext_resource type="AudioStream" uid="uid://dojlcn640cgt6" path="res://assets/soundtrack/props/Switch.wav" id="4_laht4"]
 
 [node name="settings" type="Node2D" unique_id=1190145560]
@@ -66,13 +67,15 @@ offset_top = -23.0
 offset_right = 265.0
 text = "music"
 
-[node name="Button" type="Button" parent="Control3/controlBotoes" unique_id=1524285035]
+[node name="back_button" type="Button" parent="Control3/controlBotoes" unique_id=2031725466]
 layout_mode = 0
-offset_left = -622.0
-offset_top = 289.0
-offset_right = -541.0
-offset_bottom = 320.0
-text = "voltar"
+offset_left = -633.0
+offset_top = 296.0
+offset_right = -545.0
+offset_bottom = 336.0
+theme_override_fonts/font = ExtResource("4_h1cik")
+theme_override_font_sizes/font_size = 32
+text = "Voltar"
 
 [node name="controlMoldura" type="Control" parent="Control3" unique_id=2091216568]
 anchors_preset = 0
@@ -92,4 +95,4 @@ expand_mode = 1
 [connection signal="pressed" from="Control3/controlBotoes/controles" to="." method="_on_controles_pressed"]
 [connection signal="value_changed" from="Control3/controlBotoes/master_slider" to="." method="_on_master_slider_value_changed"]
 [connection signal="value_changed" from="Control3/controlBotoes/music_slider" to="." method="_on_music_slider_value_changed"]
-[connection signal="pressed" from="Control3/controlBotoes/Button" to="." method="_on_button_pressed"]
+[connection signal="pressed" from="Control3/controlBotoes/back_button" to="." method="_on_back_button_pressed"]

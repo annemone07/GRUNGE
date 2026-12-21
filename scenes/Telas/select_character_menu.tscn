@@ -3,6 +3,7 @@
 [ext_resource type="Script" uid="uid://cfa0xctt44m0d" path="res://scripts/select_characters.gd" id="1_kanji"]
 [ext_resource type="Texture2D" uid="uid://dwl1y6upqomeb" path="res://assets/backgrounds/Menu_02.jpeg" id="2_qsgly"]
 [ext_resource type="AudioStream" uid="uid://dojlcn640cgt6" path="res://assets/soundtrack/props/Switch.wav" id="3_nxdkm"]
+[ext_resource type="FontFile" uid="uid://xi7ojbs5i05b" path="res://assets/fonts/KiwiSoda.ttf" id="4_k6g0u"]
 
 [node name="SelectCharacters" type="Node2D" unique_id=192584206]
 script = ExtResource("1_kanji")
@@ -32,4 +33,14 @@ text = "Começar"
 [node name="Transition" type="AudioStreamPlayer" parent="." unique_id=539478152]
 stream = ExtResource("3_nxdkm")
 
+[node name="back_button" type="Button" parent="." unique_id=856741089]
+offset_left = 52.0
+offset_top = 691.0
+offset_right = 140.0
+offset_bottom = 731.0
+theme_override_fonts/font = ExtResource("4_k6g0u")
+theme_override_font_sizes/font_size = 32
+text = "Voltar"
+
 [connection signal="pressed" from="Comecar" to="." method="_on_start_game_pressed"]
+[connection signal="pressed" from="back_button" to="." method="_on_back_button_pressed"]

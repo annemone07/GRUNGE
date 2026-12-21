@@ -22,10 +22,10 @@ func _ready() -> void:
 # Called every frame. 'delta' is the elapsed time since the previous frame.
 func _process(delta: float) -> void:
 	if Input.is_action_just_pressed("customAction_player1_select") or Input.is_action_just_pressed("customAction_player1_select"):
-		_on_button_pressed()
+		_on_back_button_pressed()
 
 
-func _on_button_pressed() -> void:
+func _on_back_button_pressed() -> void:
 	var stage_scene = load("res://scenes/telas/starter_menu.tscn")
 	var main_node = get_tree().root.get_node_or_null("Main")
 	if main_node and stage_scene:

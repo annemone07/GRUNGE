@@ -36,8 +36,9 @@ func _on_master_slider_value_changed(value: float) -> void:
 	Globals.volume_master = value
 
 
-func _on_button_pressed() -> void:
-	var stage_scene = load("res://scenes/telas/starter_menu.tscn")
+func _on_controles_pressed() -> void:
+	
+	var stage_scene = load("res://scenes/telas/controles.tscn")
 	var old_stage_id = get_tree().root.get_node("Main").get_child_count()-1
 	if stage_scene:
 		var stage = stage_scene.instantiate()
@@ -47,9 +48,8 @@ func _on_button_pressed() -> void:
 		print("Erro: Não conseguimos encontrar a cena.")
 
 
-func _on_controles_pressed() -> void:
-	
-	var stage_scene = load("res://scenes/telas/controles.tscn")
+func _on_back_button_pressed() -> void:
+	var stage_scene = load("res://scenes/telas/starter_menu.tscn")
 	var old_stage_id = get_tree().root.get_node("Main").get_child_count()-1
 	if stage_scene:
 		var stage = stage_scene.instantiate()
