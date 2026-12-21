@@ -3,18 +3,12 @@
 [ext_resource type="Script" uid="uid://bi5jqoedmirgn" path="res://scripts/controles.gd" id="1_egukw"]
 [ext_resource type="Script" uid="uid://fcr13veo54w2" path="res://scripts/controlesBT.gd" id="2_tq8to"]
 [ext_resource type="Script" uid="uid://m8ri3u4qekeg" path="res://scripts/v_box_container.gd" id="2_wq417"]
+[ext_resource type="FontFile" uid="uid://xi7ojbs5i05b" path="res://assets/fonts/KiwiSoda.ttf" id="4_1qxhu"]
 
 [node name="controles" type="Node2D" unique_id=531924832]
 script = ExtResource("1_egukw")
 
 [node name="Camera2D" type="Camera2D" parent="." unique_id=642506473]
-
-[node name="Voltar" type="Button" parent="." unique_id=1521251327]
-offset_left = -607.0
-offset_top = 273.0
-offset_right = -290.0
-offset_bottom = 351.0
-text = "voltar"
 
 [node name="Label" type="Label" parent="." unique_id=169688538]
 offset_left = -445.0
@@ -167,4 +161,13 @@ script = ExtResource("2_tq8to")
 layout_mode = 2
 script = ExtResource("2_tq8to")
 
-[connection signal="pressed" from="Voltar" to="." method="_on_button_pressed"]
+[node name="back_button" type="Button" parent="." unique_id=282247386]
+offset_left = -623.0
+offset_top = 302.0
+offset_right = -535.0
+offset_bottom = 342.0
+theme_override_fonts/font = ExtResource("4_1qxhu")
+theme_override_font_sizes/font_size = 32
+text = "Voltar"
+
+[connection signal="pressed" from="back_button" to="." method="_on_back_button_pressed"]
